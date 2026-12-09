@@ -1,0 +1,7 @@
+{
+  "profile": {
+    "add_person_enabled": false,
+    "browser_guest_enabled": false,
+    "show_picker_on_startup": false
+  }
+}

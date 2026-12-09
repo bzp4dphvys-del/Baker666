@@ -1,0 +1,19 @@
+{
+  "https_first_mode_incognito_enabled": true,
+  "https_only_mode_enabled": true,
+  "incognito": {
+    "mode_availability": 2
+  },
+  "profile": {
+    "default_content_setting_values": {
+      "geolocation": 2,
+      "geolocation-with-options": {
+        "approximate": 2,
+        "precise": 2
+      }
+    }
+  },
+  "webrtc": {
+    "ip_handling_policy": "disable_non_proxied_udp"
+  }
+}
